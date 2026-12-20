@@ -81,4 +81,4 @@ bin/supersuperharness web --open   # 另开终端，打开网页
 
 ## 致谢与许可
 
-参考 DeepSeek 的 *Exploring Super-agent Design* 和 [`dsh-superagent-prototype`](https://github.com/deepseek-ai/dsh-superagent-prototype)，本项目独立开发。[MIT License](LICENSE)
+参考 DeepSeek 的 *Exploring Super-agent Design* 和 [`dsh-superagent-prototype`](https://github.com/deepseek-ai/dsh-superagent-prototype)，本项目独立开发。[MITNC-1.0](LICENSE)
