@@ -81,4 +81,4 @@ More in [Setup](docs/setup.md) and the [Guide](docs/guide.md). Common questions,
 
 ## Acknowledgements and license
 
-Inspired by DeepSeek's *Exploring Super-agent Design* and [`dsh-superagent-prototype`](https://github.com/deepseek-ai/dsh-superagent-prototype). An independent project. [MIT License](LICENSE)
+Inspired by DeepSeek's *Exploring Super-agent Design* and [`dsh-superagent-prototype`](https://github.com/deepseek-ai/dsh-superagent-prototype). An independent project. [MITNC-1.0](LICENSE)

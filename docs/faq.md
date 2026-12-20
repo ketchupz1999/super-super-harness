@@ -70,7 +70,7 @@ Start the service again. Running and queued Workers resume, and dependencies are
 
 ## How much does it cost?
 
-The project is free (MIT). Every Worker is a full Claude Code session billed by your model provider, so ten Workers cost roughly ten sessions. Putting Workers on a cheaper model is the main lever.
+The project is available at no charge under [MITNC-1.0](../LICENSE). Every Worker is a full Claude Code session billed by your model provider, so ten Workers cost roughly ten sessions. Putting Workers on a cheaper model is the main lever.
 
 ## Is it a DeepSeek project?
 
